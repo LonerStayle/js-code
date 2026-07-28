@@ -1,0 +1,28 @@
+{
+  "name": "js-code",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "js-code — 강의용 미니 클로드코드 (내부 기법이 로그로 보이는 에이전트)",
+  "bin": {
+    "js-code": "bin/js-code.mjs"
+  },
+  "scripts": {
+    "start": "tsx src/main.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ink": "^5.2.0",
+    "openai": "^5.0.0",
+    "react": "^18.3.1",
+    "string-width": "^7.2.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
