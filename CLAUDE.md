@@ -47,7 +47,7 @@
 | 모델 프로바이더 | **OpenAI Responses API 유지** | 파이썬 하네스가 `function_call`/`function_call_output` + `prompt_cache_key` 기반으로 이미 검증됨. 기법 ⑥⑦(KV캐시 관측) 실험 설계를 그대로 이식 가능 |
 | 코어 이식 범위 | **`cc_harness` 16모듈 전부 TS 포팅 (단일 레포)** | 코어~뷰를 한 언어로 따라갈 수 있게. 뷰만 TS로 하고 파이썬을 자식 프로세스로 띄우는 안은 기각 |
 | 화면 렌더 | **inline 렌더 (alternate screen 금지)** | 스크롤백 보존이 코딩 에이전트 UX의 핵심 (기획서 §1.1) |
-| 실FS 모드 | **`--real [경로]` CLI** (TS 신규, 기획서 밖 확장) | 목 orderhub 대신 실제 폴더 편집. `src/harness/realFs.ts`의 Map 파사드가 `World.fs`에 꽂힘 — 소비자 코드 무변경. 루트 밖 경로 차단·`.env` 보호·`clear()` 금지. `--no-shell`로 실셸 제거 가능 |
+| 실FS 모드 | **기본값** (TS 신규, 기획서 밖 확장) — 플래그 없이 현재 폴더가 루트, `--real <경로>`로 지정, `--demo`가 목 orderhub 탈출구 | 실제 폴더 편집. `src/harness/realFs.ts`의 Map 파사드가 `World.fs`에 꽂힘 — 소비자 코드 무변경. 루트 밖 경로 차단·`.env` 보호·`clear()` 금지. `--no-shell`로 실셸 제거 가능 |
 
 ## 작업 원칙
 
